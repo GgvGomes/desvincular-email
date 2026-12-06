@@ -1,0 +1,13 @@
+{
+  "name": "desvincular-email",
+  "version": "1.0.0",
+  "description": "Descubra onde seu email tem conta criada e inscrições (via Gmail e Conta Google), gere um checklist e desvincule só o que você marcar.",
+  "author": {
+    "name": "GgvGomes",
+    "url": "https://github.com/GgvGomes"
+  },
+  "homepage": "https://github.com/GgvGomes/desvincular-email",
+  "repository": "https://github.com/GgvGomes/desvincular-email",
+  "license": "MIT",
+  "keywords": ["privacy", "privacidade", "gmail", "unsubscribe", "lgpd", "account-cleanup", "google-account"]
+}

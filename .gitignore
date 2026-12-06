@@ -1,0 +1,6 @@
+# Relatórios gerados pelo comando (dados pessoais)
+desvincular-*.md
+desvincular-*.txt
+!commands/desvincular-email.md
+
+.DS_Store
